@@ -262,7 +262,7 @@ www.linkedin.com/in/vishwjeet45
 
 🌍 Portfolio
 
-https://vishwjeet-45-portfolio.vercel.app
+https://www.vishwjeet.in/
 
 ---
 
